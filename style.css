@@ -1,0 +1,9 @@
+
+body{font-family:Arial;background:#0d1b2a;color:white;text-align:center}
+.layout{display:flex;gap:30px;justify-content:center;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(10,32px);gap:2px}
+.cell{width:32px;height:32px;background:#1b263b;border:1px solid #415a77}
+.ship{background:#2a9d8f}
+.preview{background:#e9c46a}
+.hit{background:red}
+.miss{background:gray}
